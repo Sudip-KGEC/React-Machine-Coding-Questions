@@ -1,16 +1,10 @@
-# React + Vite
+## Questions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Machine Coding Round The second round transitioned into a practical coding challenge, where I was asked to design a form-based UI using React.js in CodeSandbox. The problem statement included three tabs: Profile, Interest, and Settings, with specific field requirements like:
+• Age Field: Only numeric values allowed. • Email Field: Validation to ensure the correct format.
 
-Currently, two official plugins are available:
+I had to incorporate dropdowns, radio buttons, checkboxes, and implement:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+• Validation for mandatory fields. ⚫ Data persistence across tabs.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+• A Submit button that submitted the entire form only on the last tab. This coding challenge not only tested my React knowledge but also led to a discussion on scalability and maintainability. The interviewer suggested creating a form configuration object to dynamically generate the form, sparking a discussion about: • Scalability: How easily the form could be extended or modified without rewriting significant portions of the code. • Maintainability: How modular, readable, and organized code is crucial for large teams and long-term projects.
